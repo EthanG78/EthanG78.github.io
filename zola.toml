@@ -1,0 +1,97 @@
+# The URL the site will be built for
+base_url = "https://ethang78.github.io"
+
+theme = "zolanight"
+
+# The title of the site
+title = "ethang"
+
+# The description of the site
+description = "personal site"
+
+author = "Ethan Garnier"
+
+# Whether to build a search index to be used later on by a JavaScript library
+build_search_index = false
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+# Whether to minify the HTML when building the site
+minify_html = false
+
+# Whether to generate an Atom feed
+generate_feeds = true
+
+# Taxonomies
+taxonomies = [{ name = "tags" }]
+
+[markdown]
+# Whether to do syntax highlighting
+[markdown.highlighting]
+theme = "catppuccin-mocha" # Code highlighting theme
+
+# Whether to render emojis
+render_emoji = false 
+
+# Whether footnotes are rendered in the GitHub-style (at the bottom, with back references) or plain (in the place, where they are defined)
+bottom_footnotes = true
+
+[extra]
+title_separator = "/" # set as |, -, _, etc
+
+# The path to the logo of the site
+logo = "images/logo.png"
+
+# Visitor notifier based on IFTTT + Webhooks. Sample here - /static/js/monitor.js
+monitor = false
+
+# Menu items
+menu = [{ url = "/about", name = "About" }, { url = "/tags", name = "Tags" }]
+
+language_code = "en-US"
+
+# Enable OpenGraph metadata
+opengraph = true
+
+timezone = "America/Halifax"
+
+# Date and time format for displaying post dates. 
+# If left empty, the default format will be used: "%B %e, %Y at %H:%M %Z".
+# Example of a custom format: "%Y-%m-%d %H:%M:%S %z" (2024-02-04 15:30:00 +0000)
+# timeformat = ""
+
+# The path to cv file if you use cv shortcode
+# cv_file = "/files/Curriculum_Vitae.pdf"
+
+# Social links
+social_links = [
+  { platform = "email", user_id = "johndoe@example.com" },
+  { platform = "github", user_id = "johndoe" },
+  { platform = "linkedin", user_id = "johndoe" },
+  { platform = "feed", user_id = true },
+  { platform = "keyoxide", user_id = "aspe:host:XXXXXXX" },
+  # { platform = "facebook", user_id = "" },
+  # { platform = "instagram", user_id = "" },
+  # { platform = "pinterest", user_id = "" },
+  # { platform = "twitter", user_id = "" },
+  # { platform = "stackoverflow", user_id = "" },
+  # { platform = "youtube", user_id = "" },
+  # { platform = "telegram", user_id = "" },
+]
+
+[extra.zolanight]
+theme = "tokyonight"
+home_list_latest_blog_posts = true
+
+# JSON-LD metadata
+[extra.bio]
+gender = "male"
+employer_name = "Unknown"
+employer_url = "https://unknown.com"
+job_title = "Software Engineer"
+links = [
+  "https://github.com/johndoe",
+  "https://linkedin.com/in/johndoe",
+  "https://twitter.com/johndoe",
+]
