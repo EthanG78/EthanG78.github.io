@@ -1,0 +1,50 @@
+[[main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 1
+
+[[main]]
+    identifier = "blog"
+    name = "Blog"
+    url = "/posts/"
+    weight = 2
+
+[[main]]
+    identifier = "about"
+    name = "About me"
+    url = "/about/"
+    weight = 3
+
+[[main]]
+    identifier = "docs"
+    name = "Docs"
+    url = "/docs/"
+    weight = 4
+
+[[main]]
+    identifier = "categories"
+    name = "Categories"
+    url = "/categories"
+    weight = 5
+
+[[main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags"
+    weight = 6
+
+# Social Media Configuration
+
+[[social]]
+    identifier = "email"
+    name = "Email"
+    url = "mailto:ethan.ae.garnier@pm.me"
+    weight = 1
+
+
+[[social]]
+    identifier = "github"
+    name = "GitHub"
+    url = "https://github.com/EthanG78"
+    weight = 2
