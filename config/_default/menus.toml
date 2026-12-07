@@ -5,33 +5,27 @@
     weight = 1
 
 [[main]]
-    identifier = "blog"
-    name = "Blog"
-    url = "/posts/"
-    weight = 2
-
-[[main]]
     identifier = "about"
     name = "About me"
     url = "/about/"
+    weight = 2
+
+[[main]]
+    identifier = "publications"
+    name = "Publications"
+    url = "/publications/"
     weight = 3
 
 [[main]]
-    identifier = "docs"
-    name = "Docs"
-    url = "/docs/"
+    identifier = "blog"
+    name = "Blog"
+    url = "/posts/"
     weight = 4
 
 [[main]]
     identifier = "categories"
     name = "Categories"
     url = "/categories"
-    weight = 5
-
-[[main]]
-    identifier = "tags"
-    name = "Tags"
-    url = "/tags"
     weight = 6
 
 # Social Media Configuration
@@ -48,3 +42,9 @@
     name = "GitHub"
     url = "https://github.com/EthanG78"
     weight = 2
+
+[[social]]
+    identifier = "linkedin"
+    name = "LinedIn"
+    url = "https://www.linkedin.com/in/ethan-garnier-581206157/"
+    weight = 3
