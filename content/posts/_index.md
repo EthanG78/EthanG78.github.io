@@ -2,4 +2,4 @@
 title: "Blog"
 header: "Latest Posts" # Optional
 ---
-See What I’ve Written Lately
+See what I've written about lately!

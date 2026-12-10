@@ -1,7 +1,7 @@
 ---
 title: "The Math Behind a Robot Arm"
 date: 2025-12-09T11:00:00+07:00
-draft: false
+draft: true 
 description: "Forward and inverse kinematics for a two-joint arm, explained with a little trigonometry."
 categories:
   - Research

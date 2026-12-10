@@ -76,8 +76,6 @@ The image gets its real width and height, so the page does not jump while it loa
 img shortcode: "dog.jpg" not found in page bundle. "content/posts/my-trip/index.md:12:1"
 ```
 
-See it in action in the [Markdown Cheat Sheet]({{< relref "/posts/markdown-cheat-sheet#images" >}}).
-
 ## Task list
 
 Markdown task lists normally keep their bullet points next to the checkboxes. Put `task-list` on the line before the list to remove them:
@@ -107,5 +105,3 @@ Hugo ships its own shortcodes, and they all work with Lowkey. The most useful on
 | `gist`      | Embedding a GitHub Gist |
 | `figure`    | An image with more options than `img`, including images outside the page bundle |
 | `highlight` | Code highlighting with options, inside other shortcodes |
-
-See [Hugo's shortcode documentation](https://gohugo.io/content-management/shortcodes/) for their options. To write your own, see [Overriding templates]({{< relref "/docs/customization/layouts#your-own-shortcodes" >}}).
