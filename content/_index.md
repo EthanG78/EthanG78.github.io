@@ -2,7 +2,7 @@
 title: "Hello, I'm Ethan!"
 draft: false
 ---
-This is a website I've throw together to act as a sort of digital catalogue of my work, my interests, and cool things I find myself doing. 
+This is a website I've thrown together to act as a sort of digital catalogue of my work, my interests, and cool things I find myself doing. 
 
 I am currently pursuing a PhD in Mechnical Engineering at the University of New Brunswick within the [Numerical Turbulence and Combustion Group](https://mxyao.github.io/), applying my background in software engineering to difficult high-performance computing problems in computation fluid dynamics.
 
