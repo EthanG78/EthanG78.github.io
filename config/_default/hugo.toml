@@ -30,6 +30,9 @@ summaryLength = 15
     style = 'dracula'
     tabWidth = 4
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
 
 # NOTE(Ethan): Unable to serve TailwindCSS even with securiy properly defined... Disabling for now.
 [security.node.permissions]
