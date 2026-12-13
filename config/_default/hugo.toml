@@ -1,4 +1,4 @@
-baseURL = 'https://ethang78.github.io/'
+baseURL = 'ethang.ca'
 copyright = "{year}"
 locale = 'en-US'
 defaultContentLanguage = 'en'
